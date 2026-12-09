@@ -479,9 +479,10 @@ export const useCoordinateInfo = ({
         }
 
         const flatResults = allResults.flat();
-        const clonedResults = _cloneDeep(flatResults);
 
-        setFeatureResults(clonedResults);
+        // Keep live OpenLayers instances intact. Deep cloning a layer can traverse
+        // its map and mutate canvas proxies belonging to other layers' renderers.
+        setFeatureResults(flatResults);
         onSuccess?.();
       } catch (error: any) {
         if (error.name !== 'AbortError') {
