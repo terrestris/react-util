@@ -1,3 +1,10 @@
+## [12.4.5](https://github.com/terrestris/react-util/compare/v12.4.4...v12.4.5) (2026-12-10)
+
+
+### Bug Fixes
+
+* do not use cloneDeep to avoid map traversal ([fd3bf02](https://github.com/terrestris/react-util/commit/fd3bf0261f23f2ea087345cd7b5c3cce352f74e4))
+
 ## [12.4.4](https://github.com/terrestris/react-util/compare/v12.4.3...v12.4.4) (2026-04-01)
 
 
